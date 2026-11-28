@@ -3,8 +3,8 @@
     {
       "hi": 0.1,
       "lo": 0.0,
-      "mean_forecast": 0.07814675476739578,
-      "n": 3,
+      "mean_forecast": 0.07385326910666282,
+      "n": 4,
       "observed": 0.0
     },
     {
@@ -72,41 +72,41 @@
     }
   ],
   "contamination": {
-    "brier_post": 0.07867788975870267,
+    "brier_post": 0.07332358933439286,
     "brier_pre": null,
-    "n_post": 13,
+    "n_post": 14,
     "n_pre": 0,
     "suspicious": false
   },
-  "generated_at": "2026-11-27T16:50:50.093793+00:00",
-  "mean_cost_usd": 0.1314665172142857,
-  "mean_latency_s": 21.983711902942858,
-  "mean_searches": 11.428571428571429,
+  "generated_at": "2026-11-28T15:42:33.652089+00:00",
+  "mean_cost_usd": 0.13222309333333335,
+  "mean_latency_s": 21.856371093760004,
+  "mean_searches": 11.506666666666666,
   "model_cutoff": "2026-07-01T00:00:00+00:00",
   "models": {
-    "claude-haiku-5-5": 70
+    "claude-haiku-5-5": 75
   },
-  "n_bets": 7,
-  "n_open": 57,
-  "n_resolved": 13,
-  "n_scored": 13,
-  "n_total": 70,
+  "n_bets": 8,
+  "n_open": 61,
+  "n_resolved": 14,
+  "n_scored": 14,
+  "n_total": 75,
   "parse_failures": 0,
-  "pnl_usd": -6.016810000000012,
-  "samples": 350,
+  "pnl_usd": 8.13646999999999,
+  "samples": 375,
   "scores": {
-    "brier_final": 0.07867788975870267,
-    "brier_market": 0.09079709615384615,
-    "brier_model": 0.10648661893610846,
+    "brier_final": 0.07332358933439286,
+    "brier_market": 0.08825623214285713,
+    "brier_model": 0.09889352522908766,
     "bss": {
-      "bss": 0.13347570471426484,
-      "ci_high": 0.540623936162071,
-      "ci_low": -0.45785331186171113,
-      "n": 13,
-      "p_beat_market": 0.7268
+      "bss": 0.16919646857678394,
+      "ci_high": 0.582659834915785,
+      "ci_low": -0.31052996202332833,
+      "n": 14,
+      "p_beat_market": 0.8032
     },
-    "log_loss_final": 0.2784016149468846,
-    "log_loss_market": 0.30530112259742304
+    "log_loss_final": 0.263009417173463,
+    "log_loss_market": 0.30262814563729296
   },
-  "total_cost_usd": 9.202656205
+  "total_cost_usd": 9.916732000000001
 }
