@@ -24,9 +24,9 @@
     {
       "hi": 0.4,
       "lo": 0.3,
-      "mean_forecast": 0.32984670253260645,
-      "n": 4,
-      "observed": 0.25
+      "mean_forecast": 0.3355805243267885,
+      "n": 5,
+      "observed": 0.2
     },
     {
       "hi": 0.5,
@@ -72,41 +72,41 @@
     }
   ],
   "contamination": {
-    "brier_post": 0.13481012928746122,
+    "brier_post": 0.13468705983276638,
     "brier_pre": null,
-    "n_post": 50,
+    "n_post": 51,
     "n_pre": 0,
     "suspicious": false
   },
-  "generated_at": "2026-12-07T19:55:56.983250+00:00",
-  "mean_cost_usd": 0.133262415,
-  "mean_latency_s": 21.196711071391306,
-  "mean_searches": 11.547826086956523,
+  "generated_at": "2026-12-08T18:47:08.875590+00:00",
+  "mean_cost_usd": 0.13364941258333335,
+  "mean_latency_s": 20.967247209766665,
+  "mean_searches": 11.591666666666667,
   "model_cutoff": "2026-07-01T00:00:00+00:00",
   "models": {
-    "claude-haiku-5-5": 115
+    "claude-haiku-5-5": 120
   },
   "n_bets": 28,
-  "n_open": 65,
-  "n_resolved": 50,
-  "n_scored": 50,
-  "n_total": 115,
+  "n_open": 69,
+  "n_resolved": 51,
+  "n_scored": 51,
+  "n_total": 120,
   "parse_failures": 1,
   "pnl_usd": -73.47394999999999,
-  "samples": 574,
+  "samples": 599,
   "scores": {
-    "brier_final": 0.13481012928746122,
-    "brier_market": 0.11939600999999998,
-    "brier_model": 0.17424043421585464,
+    "brier_final": 0.13468705983276638,
+    "brier_market": 0.11919020588235295,
+    "brier_model": 0.17377684058447523,
     "bss": {
-      "bss": -0.12910079061654778,
-      "ci_high": 0.18072436730734392,
-      "ci_low": -0.5062830169676155,
-      "n": 50,
-      "p_beat_market": 0.2396
+      "bss": -0.13001784698408558,
+      "ci_high": 0.18255410572442038,
+      "ci_low": -0.4919107031500412,
+      "n": 51,
+      "p_beat_market": 0.224
     },
-    "log_loss_final": 0.42671058255748173,
-    "log_loss_market": 0.3755278649180992
+    "log_loss_final": 0.42704901707471515,
+    "log_loss_market": 0.3760170747549429
   },
-  "total_cost_usd": 15.325177725
+  "total_cost_usd": 16.03792951
 }
