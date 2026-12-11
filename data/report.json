@@ -3,9 +3,9 @@
     {
       "hi": 0.1,
       "lo": 0.0,
-      "mean_forecast": 0.0657306388509631,
-      "n": 14,
-      "observed": 0.07142857142857142
+      "mean_forecast": 0.062831423228458,
+      "n": 17,
+      "observed": 0.058823529411764705
     },
     {
       "hi": 0.2,
@@ -72,41 +72,41 @@
     }
   ],
   "contamination": {
-    "brier_post": 0.12782348158028695,
+    "brier_post": 0.1221586565959485,
     "brier_pre": null,
-    "n_post": 63,
+    "n_post": 66,
     "n_pre": 0,
     "suspicious": false
   },
-  "generated_at": "2026-12-10T23:06:46.060801+00:00",
-  "mean_cost_usd": 0.1337962278846154,
-  "mean_latency_s": 20.792389768223078,
-  "mean_searches": 11.592307692307692,
+  "generated_at": "2026-12-11T23:45:19.669072+00:00",
+  "mean_cost_usd": 0.13378908085185184,
+  "mean_latency_s": 20.685721119451856,
+  "mean_searches": 11.592592592592593,
   "model_cutoff": "2026-07-01T00:00:00+00:00",
   "models": {
-    "claude-haiku-5-5": 130
+    "claude-haiku-5-5": 135
   },
   "n_bets": 36,
-  "n_open": 67,
-  "n_resolved": 63,
-  "n_scored": 63,
-  "n_total": 130,
+  "n_open": 69,
+  "n_resolved": 66,
+  "n_scored": 66,
+  "n_total": 135,
   "parse_failures": 1,
   "pnl_usd": -91.22510999999999,
-  "samples": 649,
+  "samples": 674,
   "scores": {
-    "brier_final": 0.12782348158028695,
-    "brier_market": 0.11490992857142858,
-    "brier_model": 0.16701274753968598,
+    "brier_final": 0.1221586565959485,
+    "brier_market": 0.1099933484848485,
+    "brier_model": 0.15949425185692556,
     "bss": {
-      "bss": -0.11237978449208796,
-      "ci_high": 0.16954007333252064,
-      "ci_low": -0.449076260984501,
-      "n": 63,
-      "p_beat_market": 0.2488
+      "bss": -0.11060039792111409,
+      "ci_high": 0.171792059699773,
+      "ci_low": -0.44317977005028936,
+      "n": 66,
+      "p_beat_market": 0.2428
     },
-    "log_loss_final": 0.409456923947561,
-    "log_loss_market": 0.36733712704161847
+    "log_loss_final": 0.39316288644209524,
+    "log_loss_market": 0.3541387083434014
   },
-  "total_cost_usd": 17.393509625
+  "total_cost_usd": 18.061525915
 }
