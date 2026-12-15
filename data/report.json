@@ -3,16 +3,16 @@
     {
       "hi": 0.1,
       "lo": 0.0,
-      "mean_forecast": 0.06286869095631882,
-      "n": 19,
-      "observed": 0.05263157894736842
+      "mean_forecast": 0.062438482931524264,
+      "n": 20,
+      "observed": 0.05
     },
     {
       "hi": 0.2,
       "lo": 0.1,
-      "mean_forecast": 0.13894959061972442,
-      "n": 15,
-      "observed": 0.13333333333333333
+      "mean_forecast": 0.1390707101894933,
+      "n": 16,
+      "observed": 0.125
     },
     {
       "hi": 0.3,
@@ -38,16 +38,16 @@
     {
       "hi": 0.6,
       "lo": 0.5,
-      "mean_forecast": 0.5576481662139027,
-      "n": 4,
-      "observed": 0.5
+      "mean_forecast": 0.5575386147220175,
+      "n": 5,
+      "observed": 0.6
     },
     {
       "hi": 0.7,
       "lo": 0.6,
-      "mean_forecast": 0.6568423524909149,
-      "n": 6,
-      "observed": 0.8333333333333334
+      "mean_forecast": 0.657520571386219,
+      "n": 7,
+      "observed": 0.8571428571428571
     },
     {
       "hi": 0.8,
@@ -72,41 +72,41 @@
     }
   ],
   "contamination": {
-    "brier_post": 0.128652479685804,
+    "brier_post": 0.12633024203523183,
     "brier_pre": null,
-    "n_post": 74,
+    "n_post": 78,
     "n_pre": 0,
     "suspicious": false
   },
-  "generated_at": "2026-12-13T21:57:45.394182+00:00",
-  "mean_cost_usd": 0.1337718245862069,
-  "mean_latency_s": 20.3944861924,
-  "mean_searches": 11.6,
+  "generated_at": "2026-12-15T02:10:52.382000+00:00",
+  "mean_cost_usd": 0.1332618956,
+  "mean_latency_s": 20.27233991680667,
+  "mean_searches": 11.553333333333333,
   "model_cutoff": "2026-07-01T00:00:00+00:00",
   "models": {
-    "claude-haiku-5-5": 145
+    "claude-haiku-5-5": 150
   },
-  "n_bets": 41,
-  "n_open": 71,
-  "n_resolved": 74,
-  "n_scored": 74,
-  "n_total": 145,
+  "n_bets": 44,
+  "n_open": 72,
+  "n_resolved": 78,
+  "n_scored": 78,
+  "n_total": 150,
   "parse_failures": 1,
-  "pnl_usd": -95.69948,
-  "samples": 724,
+  "pnl_usd": -90.09210999999999,
+  "samples": 749,
   "scores": {
-    "brier_final": 0.128652479685804,
-    "brier_market": 0.11656452702702703,
-    "brier_model": 0.16389474167694884,
+    "brier_final": 0.12633024203523183,
+    "brier_market": 0.11532916666666669,
+    "brier_model": 0.16005747750636845,
     "bss": {
-      "bss": -0.10370181192408756,
-      "ci_high": 0.13523036042329734,
-      "ci_low": -0.39019796842408566,
-      "n": 74,
-      "p_beat_market": 0.2028
+      "bss": -0.09538849266431715,
+      "ci_high": 0.13336502337753336,
+      "ci_low": -0.36127822521480735,
+      "n": 78,
+      "p_beat_market": 0.222
     },
-    "log_loss_final": 0.4095100334830177,
-    "log_loss_market": 0.3703257382888202
+    "log_loss_final": 0.40396807017505215,
+    "log_loss_market": 0.36920426427657094
   },
-  "total_cost_usd": 19.396914565
+  "total_cost_usd": 19.98928434
 }
