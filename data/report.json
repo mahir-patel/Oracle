@@ -78,22 +78,22 @@
     "n_pre": 0,
     "suspicious": false
   },
-  "generated_at": "2026-12-23T14:02:19.356995+00:00",
-  "mean_cost_usd": 0.13375739276923077,
-  "mean_latency_s": 20.360304739297437,
-  "mean_searches": 11.61025641025641,
+  "generated_at": "2026-12-24T14:05:02.144274+00:00",
+  "mean_cost_usd": 0.1339187052030457,
+  "mean_latency_s": 20.34898865239086,
+  "mean_searches": 11.629441624365482,
   "model_cutoff": "2026-07-01T00:00:00+00:00",
   "models": {
-    "claude-haiku-5-5": 195
+    "claude-haiku-5-5": 197
   },
   "n_bets": 59,
-  "n_open": 86,
+  "n_open": 88,
   "n_resolved": 109,
   "n_scored": 109,
-  "n_total": 195,
+  "n_total": 197,
   "parse_failures": 1,
   "pnl_usd": -206.36892999999998,
-  "samples": 974,
+  "samples": 984,
   "scores": {
     "brier_final": 0.12999059108871527,
     "brier_market": 0.10672323623853211,
@@ -108,5 +108,5 @@
     "log_loss_final": 0.4158966677834386,
     "log_loss_market": 0.35152742380640956
   },
-  "total_cost_usd": 26.08269159
+  "total_cost_usd": 26.381984925
 }
