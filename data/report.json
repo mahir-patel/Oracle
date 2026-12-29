@@ -24,9 +24,9 @@
     {
       "hi": 0.4,
       "lo": 0.3,
-      "mean_forecast": 0.3524769472216869,
-      "n": 9,
-      "observed": 0.3333333333333333
+      "mean_forecast": 0.35498448506497743,
+      "n": 11,
+      "observed": 0.2727272727272727
     },
     {
       "hi": 0.5,
@@ -72,41 +72,41 @@
     }
   ],
   "contamination": {
-    "brier_post": 0.12610617769677102,
+    "brier_post": 0.12624322732934057,
     "brier_pre": null,
-    "n_post": 120,
+    "n_post": 122,
     "n_pre": 0,
     "suspicious": false
   },
-  "generated_at": "2026-12-28T16:58:26.052135+00:00",
-  "mean_cost_usd": 0.13404318101449275,
-  "mean_latency_s": 20.36905040931401,
-  "mean_searches": 11.632850241545894,
+  "generated_at": "2026-12-29T15:14:36.505683+00:00",
+  "mean_cost_usd": 0.13389709632075472,
+  "mean_latency_s": 20.284007192981132,
+  "mean_searches": 11.622641509433961,
   "model_cutoff": "2026-07-01T00:00:00+00:00",
   "models": {
-    "claude-haiku-5-5": 207
+    "claude-haiku-5-5": 212
   },
-  "n_bets": 62,
-  "n_open": 87,
-  "n_resolved": 120,
-  "n_scored": 120,
-  "n_total": 207,
-  "parse_failures": 1,
-  "pnl_usd": -209.57442999999998,
-  "samples": 1034,
+  "n_bets": 63,
+  "n_open": 90,
+  "n_resolved": 122,
+  "n_scored": 122,
+  "n_total": 212,
+  "parse_failures": 2,
+  "pnl_usd": -229.72442999999998,
+  "samples": 1058,
   "scores": {
-    "brier_final": 0.12610617769677102,
-    "brier_market": 0.10477673333333334,
-    "brier_model": 0.17147660892944006,
+    "brier_final": 0.12624322732934057,
+    "brier_market": 0.10481830327868852,
+    "brier_model": 0.17150499033667482,
     "bss": {
-      "bss": -0.2035704271823484,
-      "ci_high": 0.011323792032573686,
-      "ci_low": -0.4606507807629898,
-      "n": 120,
-      "p_beat_market": 0.0316
+      "bss": -0.20440059970907898,
+      "ci_high": 0.0033753877012105485,
+      "ci_low": -0.46270454377319936,
+      "n": 122,
+      "p_beat_market": 0.0272
     },
-    "log_loss_final": 0.40398801616260144,
-    "log_loss_market": 0.3456802019433862
+    "log_loss_final": 0.404849203067306,
+    "log_loss_market": 0.34645528535998893
   },
-  "total_cost_usd": 27.74693847
+  "total_cost_usd": 28.386184420000003
 }
