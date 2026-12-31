@@ -3,9 +3,9 @@
     {
       "hi": 0.1,
       "lo": 0.0,
-      "mean_forecast": 0.061514390376493165,
-      "n": 35,
-      "observed": 0.08571428571428572
+      "mean_forecast": 0.06234600050449832,
+      "n": 36,
+      "observed": 0.08333333333333333
     },
     {
       "hi": 0.2,
@@ -59,54 +59,54 @@
     {
       "hi": 0.9,
       "lo": 0.8,
-      "mean_forecast": 0.8583671559406251,
-      "n": 6,
+      "mean_forecast": 0.861388307423325,
+      "n": 7,
       "observed": 1.0
     },
     {
       "hi": 1.0,
       "lo": 0.9,
-      "mean_forecast": 0.9398446485441914,
-      "n": 7,
-      "observed": 1.0
+      "mean_forecast": 0.9357794421849206,
+      "n": 8,
+      "observed": 0.875
     }
   ],
   "contamination": {
-    "brier_post": 0.12624322732934057,
+    "brier_post": 0.12998231098088994,
     "brier_pre": null,
-    "n_post": 122,
+    "n_post": 125,
     "n_pre": 0,
     "suspicious": false
   },
-  "generated_at": "2026-12-30T14:33:22.695114+00:00",
-  "mean_cost_usd": 0.1341305343778802,
-  "mean_latency_s": 20.308611955470045,
-  "mean_searches": 11.64516129032258,
+  "generated_at": "2026-12-31T14:45:26.588923+00:00",
+  "mean_cost_usd": 0.1342537911936937,
+  "mean_latency_s": 20.231753842405404,
+  "mean_searches": 11.657657657657658,
   "model_cutoff": "2026-07-01T00:00:00+00:00",
   "models": {
-    "claude-haiku-5-5": 217
+    "claude-haiku-5-5": 222
   },
   "n_bets": 63,
-  "n_open": 95,
-  "n_resolved": 122,
-  "n_scored": 122,
-  "n_total": 217,
+  "n_open": 97,
+  "n_resolved": 125,
+  "n_scored": 125,
+  "n_total": 222,
   "parse_failures": 2,
   "pnl_usd": -229.72442999999998,
-  "samples": 1083,
+  "samples": 1108,
   "scores": {
-    "brier_final": 0.12624322732934057,
-    "brier_market": 0.10481830327868852,
-    "brier_model": 0.17150499033667482,
+    "brier_final": 0.12998231098088994,
+    "brier_market": 0.10979466399999999,
+    "brier_model": 0.17308457153164095,
     "bss": {
-      "bss": -0.20440059970907898,
-      "ci_high": 0.0033753877012105485,
-      "ci_low": -0.46270454377319936,
-      "n": 122,
-      "p_beat_market": 0.0272
+      "bss": -0.18386728685548825,
+      "ci_high": 0.01101931565940979,
+      "ci_low": -0.412950203856426,
+      "n": 125,
+      "p_beat_market": 0.0338
     },
-    "log_loss_final": 0.404849203067306,
-    "log_loss_market": 0.34645528535998893
+    "log_loss_final": 0.4159562404897863,
+    "log_loss_market": 0.3643354667897369
   },
-  "total_cost_usd": 29.10632596
+  "total_cost_usd": 29.804341645
 }
